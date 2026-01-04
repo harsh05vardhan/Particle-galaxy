@@ -1,0 +1,22 @@
+{
+  "name": "particle-galaxy-threejs",
+  "version": "1.0.0",
+  "description": "Interactive 3D particle galaxy using Three.js",
+  "main": "main.js",
+  "scripts": {
+    "start": "npx http-server -p 8000 -c-1",
+    "dev": "npx http-server -p 8000 -c-1"
+  },
+  "keywords": [
+    "three.js",
+    "webgl",
+    "particles",
+    "3d",
+    "interactive",
+    "galaxy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Particle Galaxy - Three.js</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            overflow: hidden;
+            font-family: 'Arial', sans-serif;
+            background: #000;
+        }
+
+        #canvas-container {
+            width: 100vw;
+            height: 100vh;
+        }
+
+        #info {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: #fff;
+            z-index: 100;
+            pointer-events: none;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        #info h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        #info p {
+            font-size: 1.1em;
+            margin: 5px 0;
+            opacity: 0.9;
+        }
+
+        #controls {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            color: #fff;
+            z-index: 100;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            pointer-events: none;
+        }
+
+        #controls h3 {
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+
+        #controls ul {
+            list-style: none;
+            line-height: 1.8;
+        }
+
+        .loader {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #fff;
+            font-size: 1.2em;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <div id="info">
+        <h1>✨ Particle Galaxy</h1>
+        <p>Interactive 3D Particle System</p>
+        <p id="particle-count">Loading particles...</p>
+    </div>
+    <div id="controls">
+        <h3>Controls</h3>
+        <ul>
+            <li>🖱️ Move mouse to interact</li>
+            <li>🔄 Particles respond to cursor</li>
+            <li>📐 Camera auto-rotates</li>
+        </ul>
+    </div>
+    <div class="loader" id="loader">Loading beautiful particles...</div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
